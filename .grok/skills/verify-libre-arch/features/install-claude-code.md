@@ -11,8 +11,8 @@ A user adds LibreArch-Claude-Code as a plugin marketplace in Claude Code and ins
 
 ## How to get to it (user POV)
 
-- Inside Claude Code: `/plugin marketplace add HermeticOrmus/LibreArch-Claude-Code`, then `/plugin install domain-driven-design@libre-arch`.
-- From a terminal: `claude plugin marketplace add HermeticOrmus/LibreArch-Claude-Code`, then `claude plugin install domain-driven-design@libre-arch`.
+- Inside Claude Code: `/plugin marketplace add Ormus-Solutions/LibreArch-Claude-Code`, then `/plugin install domain-driven-design@libre-arch`.
+- From a terminal: `claude plugin marketplace add Ormus-Solutions/LibreArch-Claude-Code`, then `claude plugin install domain-driven-design@libre-arch`.
 - `/plugin` inside Claude Code opens the plugin manager to browse the rest of the pack.
 
 ## Driving it with control-libre-arch
@@ -29,5 +29,5 @@ Preconditions:
 ## Gotchas
 
 - The marketplace name is `libre-arch` (from `.claude-plugin/marketplace.json`), not the repo name. `<plugin>@LibreArch-Claude-Code` fails in Claude Code.
-- Installing from `HermeticOrmus/LibreArch-Claude-Code` installs what is on GitHub's default branch. To prove a change, install from the tree under test, which is what the helper does.
+- Installing from `Ormus-Solutions/LibreArch-Claude-Code` installs what is on GitHub's default branch. To prove a change, install from the tree under test, which is what the helper does.
 - Claude Code loads new plugins at the next session start. The proof is the list and details read back, not a live session.

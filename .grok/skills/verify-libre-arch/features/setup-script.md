@@ -12,7 +12,7 @@ A user who cloned LibreArch-Claude-Code runs `./setup.sh` to register the checko
 
 ## How to get to it (user POV)
 
-- `git clone https://github.com/HermeticOrmus/LibreArch-Claude-Code.git`, then `cd LibreArch-Claude-Code` and `./setup.sh`.
+- `git clone https://github.com/Ormus-Solutions/LibreArch-Claude-Code.git`, then `cd LibreArch-Claude-Code` and `./setup.sh`.
 - `./setup.sh --list`, `./setup.sh --only domain-driven-design`, `./setup.sh --grok`, `./setup.sh --uninstall`.
 - `./setup.sh --help` prints the options.
 

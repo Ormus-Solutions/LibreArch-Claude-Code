@@ -4,7 +4,7 @@
 # Registers this checkout as a Claude Code plugin marketplace and installs its
 # plugins through the Claude Code CLI, so Claude Code actually loads them.
 # It does the same thing as running, inside Claude Code:
-#   /plugin marketplace add HermeticOrmus/LibreArch-Claude-Code
+#   /plugin marketplace add Ormus-Solutions/LibreArch-Claude-Code
 #   /plugin install <plugin>@libre-arch
 #
 # With --grok it installs through the Grok Build CLI (grok) instead, the same
@@ -104,7 +104,7 @@ if (( GROK )); then
 
   echo
   echo "Installed ${#SELECTED[@]} plugin(s) into Grok Build from $GROK_MARKETPLACE. Start a new Grok session (or press r in the Plugins tab) to load them."
-  echo "Tell us what worked and what is missing: https://github.com/HermeticOrmus/LibreArch-Claude-Code/issues/new?template=feedback.yml"
+  echo "Tell us what worked and what is missing: https://github.com/Ormus-Solutions/LibreArch-Claude-Code/issues/new?template=feedback.yml"
   exit 0
 fi
 
@@ -130,4 +130,4 @@ done
 
 echo
 echo "Installed ${#SELECTED[@]} plugin(s) from $MARKETPLACE. Restart Claude Code to load them."
-echo "Tell us what worked and what is missing: https://github.com/HermeticOrmus/LibreArch-Claude-Code/issues/new?template=feedback.yml"
+echo "Tell us what worked and what is missing: https://github.com/Ormus-Solutions/LibreArch-Claude-Code/issues/new?template=feedback.yml"
