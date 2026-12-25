@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/HermeticOrmus/LibreArch-Claude-Code/stargazers"><img src="https://img.shields.io/github/stars/HermeticOrmus/LibreArch-Claude-Code?style=flat-square&color=aa8142" alt="Stars" /></a>
+  <a href="https://github.com/Ormus-Solutions/LibreArch-Claude-Code/stargazers"><img src="https://img.shields.io/github/stars/Ormus-Solutions/LibreArch-Claude-Code?style=flat-square&color=aa8142" alt="Stars" /></a>
   <img src="https://img.shields.io/badge/Architecture-aa8142?style=flat-square" alt="Architecture" />
   <img src="https://img.shields.io/badge/Claude_Code-aa8142?style=flat-square&logo=anthropic&logoColor=white" alt="Claude Code" />
 </p>
@@ -54,14 +54,14 @@ Every plugin ships one agent, one slash command, and one skill: 20 agents, 20 co
 ### Install from Claude Code
 
 ```
-/plugin marketplace add HermeticOrmus/LibreArch-Claude-Code
+/plugin marketplace add Ormus-Solutions/LibreArch-Claude-Code
 /plugin install domain-driven-design@libre-arch
 ```
 
 The same from a terminal:
 
 ```bash
-claude plugin marketplace add HermeticOrmus/LibreArch-Claude-Code
+claude plugin marketplace add Ormus-Solutions/LibreArch-Claude-Code
 claude plugin install domain-driven-design@libre-arch
 ```
 
@@ -72,14 +72,14 @@ Install as many plugins as you need, then restart Claude Code to load them. `/pl
 Grok Build reads the same plugin folders. Add the marketplace, then install any plugin by name:
 
 ```bash
-grok plugin marketplace add HermeticOrmus/LibreArch-Claude-Code
+grok plugin marketplace add Ormus-Solutions/LibreArch-Claude-Code
 grok plugin install domain-driven-design@LibreArch-Claude-Code --trust
 ```
 
 Or install one plugin straight from its folder, without adding the marketplace:
 
 ```bash
-grok plugin install HermeticOrmus/LibreArch-Claude-Code#plugins/domain-driven-design --trust
+grok plugin install Ormus-Solutions/LibreArch-Claude-Code#plugins/domain-driven-design --trust
 ```
 
 `--trust` confirms you trust the source; without it Grok shows what the plugin would activate and stops. Start a new Grok session to load what you installed. From a clone, `./setup.sh --grok` installs the whole pack through the `grok` CLI. The `libre-arch-hooks` plugin uses a hook format Grok supports, but it has not been verified in a live Grok session (see the [ledger](LEDGER.md)).
@@ -87,7 +87,7 @@ grok plugin install HermeticOrmus/LibreArch-Claude-Code#plugins/domain-driven-de
 ### Install from a clone
 
 ```bash
-git clone https://github.com/HermeticOrmus/LibreArch-Claude-Code.git ~/projects/LibreArch-Claude-Code
+git clone https://github.com/Ormus-Solutions/LibreArch-Claude-Code.git ~/projects/LibreArch-Claude-Code
 cd ~/projects/LibreArch-Claude-Code
 ./setup.sh
 ```
@@ -108,16 +108,16 @@ See [QUICK_START.md](QUICK_START.md). Learning paths: [beginner](learning-paths/
 
 ## Feedback
 
-Starred this? Tell us what worked and what is missing: [open a feedback issue](https://github.com/HermeticOrmus/LibreArch-Claude-Code/issues/new?template=feedback.yml). Every piece of feedback gets an answer, and changes that come from it are credited in the release notes.
+Starred this? Tell us what worked and what is missing: [open a feedback issue](https://github.com/Ormus-Solutions/LibreArch-Claude-Code/issues/new?template=feedback.yml). Every piece of feedback gets an answer, and changes that come from it are credited in the release notes.
 
 Cracks we found and sealed: [LEDGER.md](LEDGER.md).
 
 ## Contribute
 
 - Pick up the next piece of work from the [Menu](pantry/MENU.md): each item has a Done-when anyone can check, and the research behind it lives in [`pantry/`](pantry/README.md).
-- New here? Start with the [good first issues](https://github.com/HermeticOrmus/LibreArch-Claude-Code/contribute).
-- Use the forms: [feedback](https://github.com/HermeticOrmus/LibreArch-Claude-Code/issues/new?template=feedback.yml), [routing miss](https://github.com/HermeticOrmus/LibreArch-Claude-Code/issues/new?template=routing-miss.yml) when Claude picks the wrong plugin, and [plugin proposal](https://github.com/HermeticOrmus/LibreArch-Claude-Code/issues/new?template=plugin-proposal.yml).
-- Questions and show-and-tell go in [Discussions](https://github.com/HermeticOrmus/LibreArch-Claude-Code/discussions).
+- New here? Start with the [good first issues](https://github.com/Ormus-Solutions/LibreArch-Claude-Code/contribute).
+- Use the forms: [feedback](https://github.com/Ormus-Solutions/LibreArch-Claude-Code/issues/new?template=feedback.yml), [routing miss](https://github.com/Ormus-Solutions/LibreArch-Claude-Code/issues/new?template=routing-miss.yml) when Claude picks the wrong plugin, and [plugin proposal](https://github.com/Ormus-Solutions/LibreArch-Claude-Code/issues/new?template=plugin-proposal.yml).
+- Questions and show-and-tell go in [Discussions](https://github.com/Ormus-Solutions/LibreArch-Claude-Code/discussions).
 
 ## Contributing
 
@@ -135,17 +135,17 @@ This repository is part of a growing family of open-source toolkits for Claude C
 
 ### Libre suite — comprehensive plugin bundles
 
-- [LibreUIUX-Claude-Code](https://github.com/HermeticOrmus/LibreUIUX-Claude-Code) — UI/UX development (152 agents, 70 plugins, 76 commands, 74 skills)
-- [LibreCopy-Claude-Code](https://github.com/HermeticOrmus/LibreCopy-Claude-Code) — Technical writing and documentation engineering
-- [LibreDevOps-Claude-Code](https://github.com/HermeticOrmus/LibreDevOps-Claude-Code) — DevOps engineering and infrastructure automation
-- [LibreEmbed-Claude-Code](https://github.com/HermeticOrmus/LibreEmbed-Claude-Code) — Embedded systems, firmware, and IoT development
-- [LibreFinTech-Claude-Code](https://github.com/HermeticOrmus/LibreFinTech-Claude-Code) — Financial technology development
-- [LibreGEO-Claude-Code](https://github.com/HermeticOrmus/LibreGEO-Claude-Code) — AI-search optimization (ChatGPT, Perplexity, Gemini, Google AI Overviews)
+- [LibreUIUX-Claude-Code](https://github.com/Ormus-Solutions/LibreUIUX-Claude-Code) — UI/UX development (152 agents, 70 plugins, 76 commands, 74 skills)
+- [LibreCopy-Claude-Code](https://github.com/Ormus-Solutions/LibreCopy-Claude-Code) — Technical writing and documentation engineering
+- [LibreDevOps-Claude-Code](https://github.com/Ormus-Solutions/LibreDevOps-Claude-Code) — DevOps engineering and infrastructure automation
+- [LibreEmbed-Claude-Code](https://github.com/Ormus-Solutions/LibreEmbed-Claude-Code) — Embedded systems, firmware, and IoT development
+- [LibreFinTech-Claude-Code](https://github.com/Ormus-Solutions/LibreFinTech-Claude-Code) — Financial technology development
+- [LibreGEO-Claude-Code](https://github.com/Ormus-Solutions/LibreGEO-Claude-Code) — AI-search optimization (ChatGPT, Perplexity, Gemini, Google AI Overviews)
 - [LibreGameDev-Claude-Code](https://github.com/HermeticOrmus/LibreGameDev-Claude-Code) — Game development across Godot, Unity, Unreal
-- [LibreMLOps-Claude-Code](https://github.com/HermeticOrmus/LibreMLOps-Claude-Code) — ML engineering and AI operations
-- [LibreMobileDev-Claude-Code](https://github.com/HermeticOrmus/LibreMobileDev-Claude-Code) — Mobile app development (Flutter, React Native, native iOS, native Android)
-- [LibreSecOps-Claude-Code](https://github.com/HermeticOrmus/LibreSecOps-Claude-Code) — Security operations
-- [LibreSessionFlow-Claude-Code](https://github.com/HermeticOrmus/LibreSessionFlow-Claude-Code) — Session lifecycle: handoff, pickup, absorb, explore, close
+- [LibreMLOps-Claude-Code](https://github.com/Ormus-Solutions/LibreMLOps-Claude-Code) — ML engineering and AI operations
+- [LibreMobileDev-Claude-Code](https://github.com/Ormus-Solutions/LibreMobileDev-Claude-Code) — Mobile app development (Flutter, React Native, native iOS, native Android)
+- [LibreSecOps-Claude-Code](https://github.com/Ormus-Solutions/LibreSecOps-Claude-Code) — Security operations
+- [LibreSessionFlow-Claude-Code](https://github.com/Ormus-Solutions/LibreSessionFlow-Claude-Code) — Session lifecycle: handoff, pickup, absorb, explore, close
 
 ### Skills mini-repos — single CLAUDE.md drop-ins
 

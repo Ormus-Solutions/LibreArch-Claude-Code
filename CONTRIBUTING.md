@@ -4,17 +4,17 @@ PRs welcome for plugin depth, architecture case studies, language-specific examp
 
 ## Ways to contribute
 
-- **Take a Menu item.** [`pantry/MENU.md`](pantry/MENU.md) is the ordered list of work, researched and cited in [`pantry/`](pantry/README.md), with one item marked up next and a Done-when anyone can check. Open items are also on the [`menu` issues](https://github.com/HermeticOrmus/LibreArch-Claude-Code/issues?q=is%3Aopen+label%3Amenu) and the [good first issues](https://github.com/HermeticOrmus/LibreArch-Claude-Code/contribute). Claim one by commenting on its issue, then open a pull request that says `Closes #N`.
-- **Report or fix a routing miss.** When Claude picks the wrong agent, command or skill, or none, [open a routing miss](https://github.com/HermeticOrmus/LibreArch-Claude-Code/issues/new?template=routing-miss.yml). The fix is usually a sharper `description` in the frontmatter of the file that should have run, which makes it a good first pull request.
-- **Propose or build a plugin.** [Open a plugin proposal](https://github.com/HermeticOrmus/LibreArch-Claude-Code/issues/new?template=plugin-proposal.yml) with the job it does and a Done-when. To build one, follow the layout every plugin here uses:
+- **Take a Menu item.** [`pantry/MENU.md`](pantry/MENU.md) is the ordered list of work, researched and cited in [`pantry/`](pantry/README.md), with one item marked up next and a Done-when anyone can check. Open items are also on the [`menu` issues](https://github.com/Ormus-Solutions/LibreArch-Claude-Code/issues?q=is%3Aopen+label%3Amenu) and the [good first issues](https://github.com/Ormus-Solutions/LibreArch-Claude-Code/contribute). Claim one by commenting on its issue, then open a pull request that says `Closes #N`.
+- **Report or fix a routing miss.** When Claude picks the wrong agent, command or skill, or none, [open a routing miss](https://github.com/Ormus-Solutions/LibreArch-Claude-Code/issues/new?template=routing-miss.yml). The fix is usually a sharper `description` in the frontmatter of the file that should have run, which makes it a good first pull request.
+- **Propose or build a plugin.** [Open a plugin proposal](https://github.com/Ormus-Solutions/LibreArch-Claude-Code/issues/new?template=plugin-proposal.yml) with the job it does and a Done-when. To build one, follow the layout every plugin here uses:
   - `plugins/<name>/.claude-plugin/plugin.json` with `name`, `version`, `description`, `author`, `homepage`, `repository`, `license` and `keywords`
   - `plugins/<name>/agents/<agent>.md` with `name`, `description` (start with "Use this agent when...") and `model: "inherit"` frontmatter
   - `plugins/<name>/commands/<command>.md` with `description` and, when the command has modes, `argument-hint` frontmatter
   - `plugins/<name>/skills/<skill>/SKILL.md` with `name` and `description` frontmatter that says what it provides and when to use it
   - `plugins/<name>/README.md`, and an entry in [`.claude-plugin/marketplace.json`](.claude-plugin/marketplace.json) with `name`, `source`, `description` and `version`
   - A row in the README plugin table
-- **Translate.** The pack is English only today. If you want to translate the README, QUICK_START or a learning path, open a [feedback issue](https://github.com/HermeticOrmus/LibreArch-Claude-Code/issues/new?template=feedback.yml) first so we can agree on how the translation stays in sync.
-- **Share what you built.** Post the context map, ADR log or migration plan you made with these plugins in [Discussions, Show and tell](https://github.com/HermeticOrmus/LibreArch-Claude-Code/discussions/categories/show-and-tell).
+- **Translate.** The pack is English only today. If you want to translate the README, QUICK_START or a learning path, open a [feedback issue](https://github.com/Ormus-Solutions/LibreArch-Claude-Code/issues/new?template=feedback.yml) first so we can agree on how the translation stays in sync.
+- **Share what you built.** Post the context map, ADR log or migration plan you made with these plugins in [Discussions, Show and tell](https://github.com/Ormus-Solutions/LibreArch-Claude-Code/discussions/categories/show-and-tell).
 
 ### Test your change locally
 

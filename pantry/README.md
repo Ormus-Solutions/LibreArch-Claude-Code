@@ -11,7 +11,7 @@ This folder is where the next work on LibreArch-Claude-Code comes from, in the o
 
 Rules: never invent numbers, stars or quotes; cite the URL or leave the cell blank. A person's words are evidence, never a target, and the pantry never contacts anyone.
 
-Want to add to it? Open a [feedback issue](https://github.com/HermeticOrmus/LibreArch-Claude-Code/issues/new?template=feedback.yml), or see [CONTRIBUTING.md](../CONTRIBUTING.md).
+Want to add to it? Open a [feedback issue](https://github.com/Ormus-Solutions/LibreArch-Claude-Code/issues/new?template=feedback.yml), or see [CONTRIBUTING.md](../CONTRIBUTING.md).
 
 ## Latest run
 

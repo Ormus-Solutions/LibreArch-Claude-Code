@@ -11,7 +11,7 @@ A user installs LibreArch-Claude-Code plugins with the Grok Build CLI, which rea
 
 ## How to get to it (user POV)
 
-- From a terminal: `grok plugin marketplace add HermeticOrmus/LibreArch-Claude-Code`, then `grok plugin install domain-driven-design@LibreArch-Claude-Code --trust`.
+- From a terminal: `grok plugin marketplace add Ormus-Solutions/LibreArch-Claude-Code`, then `grok plugin install domain-driven-design@LibreArch-Claude-Code --trust`.
 - From a clone: `grok plugin marketplace add <checkout>`, then `grok plugin install domain-driven-design@<checkout folder name> --trust`.
 
 ## Driving it with control-libre-arch
