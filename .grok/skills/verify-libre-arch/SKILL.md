@@ -71,4 +71,4 @@ Removes `scratch/` (the clean configs and any PR clone) from every run, and noth
 ## Helpers
 
 - `bin/control-libre-arch`: the commands above. `--help` prints them.
-- `scripts/check.sh` (repo root): the one check command CI runs on every pull request and on push to `main`.
+- `scripts/check.sh` (repo root): the one check command. The repo has no hosted CI. Run it before you open a pull request; a maintainer does the same on the PR head before a merge.

@@ -47,6 +47,6 @@ claude plugin details <name>@libre-arch
 echo '{"tool_name":"Edit","tool_input":{"file_path":".env"},"cwd":"."}' | bash plugins/libre-arch-hooks/hooks/pre-tool-use.sh
 ```
 
-CI (`.github/workflows/check.yml`, running `bash scripts/check.sh`) runs the same validation and clean-config install for every plugin on every pull request. A first-time contributor's CI run waits until a maintainer approves it.
+There is no hosted CI. `bash scripts/check.sh` is the one check command: it validates the marketplace and every plugin with Claude Code and with Grok Build, then installs every plugin into a scratch config. It needs `claude`, `grok`, `jq`, `git` and `python3` on PATH, and it never touches your own config. Run it before you open a pull request. A maintainer runs it on the PR head before a merge.
 
 `feat/`, `fix/`, `deepen/<plugin>`, `casestudy/<slug>`. MIT, no CLA.
