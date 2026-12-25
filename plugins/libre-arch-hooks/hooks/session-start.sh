@@ -50,7 +50,7 @@ if (( ${#manifests[@]} > 0 )); then
 fi
 
 adrs=0
-[[ -d "$dir/docs/architecture/decisions" || -d "$dir/docs/adr" || -d "$dir/docs/adrs" || -d "$dir/adr" ]] && adrs=1
+[[ -d "$dir/docs/architecture/decisions" || -d "$dir/docs/adr" || -d "$dir/docs/adrs" || -d "$dir/adr" || -d "$dir/docs/decisions" || -d "$dir/doc/adr" ]] && adrs=1
 archdocs=0
 [[ -d "$dir/docs/architecture" || -f "$dir/ARCHITECTURE.md" ]] && archdocs=1
 
