@@ -2,6 +2,14 @@
 
 Creates, maintains, supersedes, and audits Architecture Decision Records. Covers Nygard format, MADR (Markdown Architectural Decision Records), Y-Statements, ADR status lifecycle, fitness functions for enforcement, and linking decisions to code.
 
+## Install
+
+```
+/plugin install architecture-decision-records --marketplace Ormus-Solutions/LibreArch-Claude-Code
+```
+
+On a Claude Code that does not know `--marketplace`, add the marketplace first: `/plugin marketplace add Ormus-Solutions/LibreArch-Claude-Code`, then `/plugin install architecture-decision-records@libre-arch`.
+
 ## Contents
 
 ### Agents

@@ -2,6 +2,14 @@
 
 Ports and adapters architecture (Alistair Cockburn 2005): driving ports, driven ports, adapter implementations, dependency inversion, framework-free domain testing, and ArchUnit enforcement.
 
+## Install
+
+```
+/plugin install hexagonal-architecture --marketplace Ormus-Solutions/LibreArch-Claude-Code
+```
+
+On a Claude Code that does not know `--marketplace`, add the marketplace first: `/plugin marketplace add Ormus-Solutions/LibreArch-Claude-Code`, then `/plugin install hexagonal-architecture@libre-arch`.
+
 ## Contents
 
 ### Agents

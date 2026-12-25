@@ -2,6 +2,14 @@
 
 Designs and configures circuit breakers, bulkheads, retry strategies, and timeout budgets for distributed services. Prevents cascading failures through state-machine-based failure detection and fallback hierarchies.
 
+## Install
+
+```
+/plugin install circuit-breaker --marketplace Ormus-Solutions/LibreArch-Claude-Code
+```
+
+On a Claude Code that does not know `--marketplace`, add the marketplace first: `/plugin marketplace add Ormus-Solutions/LibreArch-Claude-Code`, then `/plugin install circuit-breaker@libre-arch`.
+
 ## Contents
 
 ### Agents

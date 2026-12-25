@@ -2,6 +2,14 @@
 
 Modular monolith design, module boundary enforcement, vertical slicing, decomposition readiness assessment, and the case for staying on a monolith when teams and domains don't yet warrant microservices.
 
+## Install
+
+```
+/plugin install monolith-patterns --marketplace Ormus-Solutions/LibreArch-Claude-Code
+```
+
+On a Claude Code that does not know `--marketplace`, add the marketplace first: `/plugin marketplace add Ormus-Solutions/LibreArch-Claude-Code`, then `/plugin install monolith-patterns@libre-arch`.
+
 ## Contents
 
 ### Agents

@@ -2,6 +2,14 @@
 
 Designs, audits, and enforces Clean Architecture (Robert C. Martin). Covers the dependency rule, use case interactor pattern, entity invariant enforcement, entity/DTO mapping at adapter boundaries, framework-free use case testing, and ArchUnit CI enforcement.
 
+## Install
+
+```
+/plugin install clean-architecture --marketplace Ormus-Solutions/LibreArch-Claude-Code
+```
+
+On a Claude Code that does not know `--marketplace`, add the marketplace first: `/plugin marketplace add Ormus-Solutions/LibreArch-Claude-Code`, then `/plugin install clean-architecture@libre-arch`.
+
 ## Contents
 
 ### Agents

@@ -2,6 +2,14 @@
 
 System migration patterns for extracting services from monoliths, zero-downtime database schema changes, parallel run validation, and canary deployment. Covers strangler fig, branch by abstraction, expand-contract, blue-green, and API deprecation.
 
+## Install
+
+```
+/plugin install migration-strategies --marketplace Ormus-Solutions/LibreArch-Claude-Code
+```
+
+On a Claude Code that does not know `--marketplace`, add the marketplace first: `/plugin marketplace add Ormus-Solutions/LibreArch-Claude-Code`, then `/plugin install migration-strategies@libre-arch`.
+
 ## Contents
 
 ### Agents

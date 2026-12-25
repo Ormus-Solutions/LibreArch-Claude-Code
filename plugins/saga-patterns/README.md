@@ -2,6 +2,14 @@
 
 Distributed saga design for orchestration (Temporal, Conductor, Axon) and choreography patterns, compensating transactions, saga isolation anomalies, semantic lock countermeasures, and failure recovery.
 
+## Install
+
+```
+/plugin install saga-patterns --marketplace Ormus-Solutions/LibreArch-Claude-Code
+```
+
+On a Claude Code that does not know `--marketplace`, add the marketplace first: `/plugin marketplace add Ormus-Solutions/LibreArch-Claude-Code`, then `/plugin install saga-patterns@libre-arch`.
+
 ## Contents
 
 ### Agents

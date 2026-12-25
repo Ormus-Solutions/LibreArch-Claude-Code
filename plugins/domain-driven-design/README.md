@@ -2,6 +2,14 @@
 
 > Bounded contexts, aggregates, value objects, domain events, anti-corruption layers, ubiquitous language. The patterns that align software structure to business reality.
 
+## Install
+
+```
+/plugin install domain-driven-design --marketplace Ormus-Solutions/LibreArch-Claude-Code
+```
+
+On a Claude Code that does not know `--marketplace`, add the marketplace first: `/plugin marketplace add Ormus-Solutions/LibreArch-Claude-Code`, then `/plugin install domain-driven-design@libre-arch`.
+
 ## Contents
 - **Agent**: `ddd-strategist` — designs DDD-aligned architectures
 - **Command**: `/ddd` — context mapping, aggregate design, event identification

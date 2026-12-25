@@ -2,6 +2,14 @@
 
 Designs and implements Command Query Responsibility Segregation (CQRS) and Event Sourcing systems. Covers command handlers with optimistic concurrency, event-sourced aggregate design, projection rebuilding, snapshot strategies, event schema versioning (upcasting), and EventStoreDB/Marten configuration.
 
+## Install
+
+```
+/plugin install cqrs-event-sourcing --marketplace Ormus-Solutions/LibreArch-Claude-Code
+```
+
+On a Claude Code that does not know `--marketplace`, add the marketplace first: `/plugin marketplace add Ormus-Solutions/LibreArch-Claude-Code`, then `/plugin install cqrs-event-sourcing@libre-arch`.
+
 ## Contents
 
 ### Agents

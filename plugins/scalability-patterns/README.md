@@ -2,6 +2,14 @@
 
 Horizontal and vertical scaling, AKF Scale Cube, load balancing, auto-scaling (HPA, KEDA), stateless service design, database read/write splitting, queue-based load leveling, and capacity planning with Little's Law.
 
+## Install
+
+```
+/plugin install scalability-patterns --marketplace Ormus-Solutions/LibreArch-Claude-Code
+```
+
+On a Claude Code that does not know `--marketplace`, add the marketplace first: `/plugin marketplace add Ormus-Solutions/LibreArch-Claude-Code`, then `/plugin install scalability-patterns@libre-arch`.
+
 ## Contents
 
 ### Agents

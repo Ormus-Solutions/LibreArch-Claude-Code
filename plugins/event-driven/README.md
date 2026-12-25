@@ -2,6 +2,14 @@
 
 Event-driven architecture patterns covering Kafka, AWS SNS/SQS, Azure Service Bus, CloudEvents, choreography vs orchestration, outbox pattern, dead letter queues, and schema evolution.
 
+## Install
+
+```
+/plugin install event-driven --marketplace Ormus-Solutions/LibreArch-Claude-Code
+```
+
+On a Claude Code that does not know `--marketplace`, add the marketplace first: `/plugin marketplace add Ormus-Solutions/LibreArch-Claude-Code`, then `/plugin install event-driven@libre-arch`.
+
 ## Contents
 
 ### Agents

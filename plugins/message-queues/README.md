@@ -2,6 +2,14 @@
 
 Message broker architecture for RabbitMQ, Kafka, AWS SQS/SNS, and Azure Service Bus. Covers exchange/topic topology design, delivery semantics, competing consumers, dead letter queues, consumer lag debugging, and idempotent message processing.
 
+## Install
+
+```
+/plugin install message-queues --marketplace Ormus-Solutions/LibreArch-Claude-Code
+```
+
+On a Claude Code that does not know `--marketplace`, add the marketplace first: `/plugin marketplace add Ormus-Solutions/LibreArch-Claude-Code`, then `/plugin install message-queues@libre-arch`.
+
 ## Contents
 
 ### Agents
