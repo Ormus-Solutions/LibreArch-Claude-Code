@@ -1,5 +1,16 @@
 # Changelog
 
+## [Unreleased]
+
+### Changed
+
+- 20 plugin READMEs have an Install section with the one-step line `/plugin install <plugin> --marketplace Ormus-Solutions/LibreArch-Claude-Code` and the two-step form for a Claude Code that does not know `--marketplace` (#11).
+
+### Fixed
+
+- Install lines, links and the 21 `plugin.json` files name the repo by its current owner, `Ormus-Solutions/LibreArch-Claude-Code`, instead of `HermeticOrmus/LibreArch-Claude-Code` (#13).
+- CONTRIBUTING.md, `scripts/check.sh` and the `verify-libre-arch` skill no longer say that hosted CI runs the check. They say there is no hosted CI and that you run `bash scripts/check.sh` before you open a pull request (#14).
+
 ## [1.1.0] - 2026-09-30
 
 ### Added
