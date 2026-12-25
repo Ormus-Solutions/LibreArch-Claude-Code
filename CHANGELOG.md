@@ -10,6 +10,7 @@
 
 - Install lines, links and the 21 `plugin.json` files name the repo by its current owner, `Ormus-Solutions/LibreArch-Claude-Code`, instead of `HermeticOrmus/LibreArch-Claude-Code` (#13).
 - CONTRIBUTING.md, `scripts/check.sh` and the `verify-libre-arch` skill no longer say that hosted CI runs the check. They say there is no hosted CI and that you run `bash scripts/check.sh` before you open a pull request (#14).
+- The SessionStart hook of `libre-arch-hooks` reports "ADRs present" for a project whose ADRs live in `docs/decisions` or `doc/adr`, and the hook README lists the six folders it checks (#12).
 
 ## [1.1.0] - 2026-09-30
 
