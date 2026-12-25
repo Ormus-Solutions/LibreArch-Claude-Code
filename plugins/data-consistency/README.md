@@ -2,6 +2,14 @@
 
 Designs consistency strategies for distributed systems. Covers CAP theorem (Brewer 2000), PACELC (Abadi 2012), consistency models (eventual → linearizable), CRDTs (G-Counter, OR-Set, LWW-Register), vector clocks, quorum configuration, distributed transactions (2PC, Saga), and conflict resolution strategies.
 
+## Install
+
+```
+/plugin install data-consistency --marketplace Ormus-Solutions/LibreArch-Claude-Code
+```
+
+On a Claude Code that does not know `--marketplace`, add the marketplace first: `/plugin marketplace add Ormus-Solutions/LibreArch-Claude-Code`, then `/plugin install data-consistency@libre-arch`.
+
 ## Contents
 
 ### Agents

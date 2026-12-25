@@ -2,6 +2,14 @@
 
 Structured system design methodology: requirements clarification, back-of-envelope capacity estimation, component selection, trade-off analysis, and deep dives into caching, database, and API design.
 
+## Install
+
+```
+/plugin install system-design --marketplace Ormus-Solutions/LibreArch-Claude-Code
+```
+
+On a Claude Code that does not know `--marketplace`, add the marketplace first: `/plugin marketplace add Ormus-Solutions/LibreArch-Claude-Code`, then `/plugin install system-design@libre-arch`.
+
 ## Contents
 
 ### Agents

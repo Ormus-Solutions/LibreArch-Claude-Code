@@ -2,6 +2,14 @@
 
 Designs and analyzes distributed system algorithms. Covers Raft consensus (Ongaro/Ousterhout 2014), Paxos comparison, distributed locks (Redlock + fencing tokens), gossip/SWIM failure detection, consistent hashing with virtual nodes, CAP/PACELC theorem, and partition handling strategies.
 
+## Install
+
+```
+/plugin install distributed-systems --marketplace Ormus-Solutions/LibreArch-Claude-Code
+```
+
+On a Claude Code that does not know `--marketplace`, add the marketplace first: `/plugin marketplace add Ormus-Solutions/LibreArch-Claude-Code`, then `/plugin install distributed-systems@libre-arch`.
+
 ## Contents
 
 ### Agents

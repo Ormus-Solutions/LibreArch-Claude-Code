@@ -2,6 +2,14 @@
 
 Designs, audits, and optimizes database access layers. Covers Repository pattern (Fowler 2002), Unit of Work transaction boundaries, Specification pattern, N+1 query prevention, read replica routing, connection pool sizing (HikariCP), and sharding strategies (consistent hashing).
 
+## Install
+
+```
+/plugin install database-patterns --marketplace Ormus-Solutions/LibreArch-Claude-Code
+```
+
+On a Claude Code that does not know `--marketplace`, add the marketplace first: `/plugin marketplace add Ormus-Solutions/LibreArch-Claude-Code`, then `/plugin install database-patterns@libre-arch`.
+
 ## Contents
 
 ### Agents

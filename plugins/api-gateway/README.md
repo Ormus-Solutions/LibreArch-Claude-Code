@@ -2,6 +2,14 @@
 
 Designs, configures, and audits API gateway layers for microservices architectures. Covers gateway topology selection (single gateway vs BFF vs service mesh ingress), rate limiting algorithm design, JWT/OAuth 2.0 validation at the edge, circuit breaking, and API versioning strategy.
 
+## Install
+
+```
+/plugin install api-gateway --marketplace Ormus-Solutions/LibreArch-Claude-Code
+```
+
+On a Claude Code that does not know `--marketplace`, add the marketplace first: `/plugin marketplace add Ormus-Solutions/LibreArch-Claude-Code`, then `/plugin install api-gateway@libre-arch`.
+
 ## Contents
 
 ### Agents

@@ -2,6 +2,14 @@
 
 Service registry patterns, DNS-based discovery, Kubernetes Services, Consul registration, health check design, and debugging DNS resolution failures in microservice deployments.
 
+## Install
+
+```
+/plugin install service-discovery --marketplace Ormus-Solutions/LibreArch-Claude-Code
+```
+
+On a Claude Code that does not know `--marketplace`, add the marketplace first: `/plugin marketplace add Ormus-Solutions/LibreArch-Claude-Code`, then `/plugin install service-discovery@libre-arch`.
+
 ## Contents
 
 ### Agents

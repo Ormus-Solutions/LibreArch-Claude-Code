@@ -2,6 +2,14 @@
 
 Microservice decomposition, inter-service communication, data isolation, service mesh, distributed tracing, and the boundaries between microservices and well-structured monoliths.
 
+## Install
+
+```
+/plugin install microservices --marketplace Ormus-Solutions/LibreArch-Claude-Code
+```
+
+On a Claude Code that does not know `--marketplace`, add the marketplace first: `/plugin marketplace add Ormus-Solutions/LibreArch-Claude-Code`, then `/plugin install microservices@libre-arch`.
+
 ## Contents
 
 ### Agents

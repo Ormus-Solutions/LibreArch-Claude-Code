@@ -2,6 +2,14 @@
 
 Designs, audits, and debugs caching layers for distributed systems. Covers Redis/Memcached/CDN topology selection, cache-aside/write-through/write-behind strategies, cache stampede prevention (PER algorithm), cache invalidation, Redis data structure selection, and CDN cache-control headers.
 
+## Install
+
+```
+/plugin install caching-strategies --marketplace Ormus-Solutions/LibreArch-Claude-Code
+```
+
+On a Claude Code that does not know `--marketplace`, add the marketplace first: `/plugin marketplace add Ormus-Solutions/LibreArch-Claude-Code`, then `/plugin install caching-strategies@libre-arch`.
+
 ## Contents
 
 ### Agents
